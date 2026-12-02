@@ -1,266 +1,140 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamed Hazem Elhoshy | Telecommunications &amp; Network Technician</title>
-<meta name="description" content="Portfolio of Mohamed Hazem Elhoshy, telecommunications and network technician and B.Tech IT student in Egypt.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Hazem Elhoshy | Telecom, Network & Software Builder</title>
+<meta name="description" content="Mohamed Hazem Elhoshy: CCNA-trained telecom and network technician who also builds apps, bots and web platforms.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #0d1117;
-    --card: #161b22;
-    --border: #30363d;
-    --text: #e6edf3;
-    --muted: #9da7b3;
-    --accent: #58a6ff;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-  }
-  .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
-  header {
-    padding: 72px 0 48px;
-    border-bottom: 1px solid var(--border);
-    text-align: center;
-  }
-  header h1 { font-size: 2.4rem; margin-bottom: 8px; }
-  header .tagline { color: var(--accent); font-size: 1.15rem; margin-bottom: 12px; }
-  header .meta { color: var(--muted); font-size: 0.95rem; }
-  header .links { margin-top: 18px; }
-  header .links a {
-    color: var(--accent);
-    text-decoration: none;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 6px 14px;
-    margin: 0 6px;
-    font-size: 0.9rem;
-    display: inline-block;
-  }
-  header .links a:hover { border-color: var(--accent); }
-  section { padding: 40px 0; border-bottom: 1px solid var(--border); }
-  section:last-of-type { border-bottom: none; }
-  h2 {
-    font-size: 1.4rem;
-    margin-bottom: 20px;
-    color: var(--text);
-  }
-  h2 .num { color: var(--accent); font-weight: 400; margin-right: 8px; }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 20px 24px;
-    margin-bottom: 16px;
-  }
-  .card h3 { font-size: 1.05rem; margin-bottom: 2px; }
-  .card .sub { color: var(--muted); font-size: 0.88rem; margin-bottom: 10px; }
-  .card ul { padding-left: 20px; color: var(--muted); }
-  .card ul li { margin-bottom: 4px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tag {
-    background: rgba(88,166,255,0.12);
-    color: var(--accent);
-    border-radius: 20px;
-    padding: 4px 12px;
-    font-size: 0.85rem;
-  }
-  p.about { color: var(--muted); }
-  footer {
-    text-align: center;
-    color: var(--muted);
-    font-size: 0.85rem;
-    padding: 32px 0 48px;
-  }
-  footer a { color: var(--accent); text-decoration: none; }
+:root{--bg:#070b14;--card:#0f1626;--line:#1e2a44;--tx:#e8edf7;--mu:#93a1bd;--a:#4f8cff;--b:#22d3a6}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Cairo,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65}
+[dir=rtl] body,[dir=rtl]{font-family:Cairo,Inter,sans-serif}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 85% -5%,#4f8cff33,transparent),radial-gradient(500px 400px at 5% 30%,#22d3a622,transparent);pointer-events:none;z-index:-1}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;backdrop-filter:blur(12px);background:#070b14cc;border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+nav b{font-weight:800}
+nav .links{display:flex;gap:18px;align-items:center;font-size:14px;color:var(--mu)}
+nav .links a:hover{color:var(--tx)}
+button.lang{background:var(--card);border:1px solid var(--line);color:var(--tx);padding:5px 12px;border-radius:99px;cursor:pointer;font:inherit;font-size:13px}
+.hero{padding:90px 0 60px}
+.tag{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--b);padding:5px 14px;border-radius:99px;font-size:13px;margin-bottom:22px}
+h1{font-size:clamp(36px,7vw,66px);line-height:1.1;font-weight:800;letter-spacing:-1px}
+h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);max-width:640px;margin-top:20px;font-size:18px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:12px;font-weight:600;border:1px solid var(--line);background:var(--card)}
+.btn.p{background:linear-gradient(90deg,var(--a),#6f6bff);border:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:46px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stats b{font-size:26px;display:block;color:var(--b)}
+.stats small{color:var(--mu)}
+section{padding:56px 0}
+h2{font-size:30px;margin-bottom:26px;font-weight:800}
+h2 i{font-style:normal;color:var(--a);font-size:15px;margin-inline-end:10px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:var(--a)}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--mu);font-size:15px}
+.chip{display:inline-block;font-size:12px;padding:3px 10px;border-radius:99px;background:#4f8cff22;color:#9dbdff;margin:12px 6px 0 0}
+[dir=rtl] .chip{margin:12px 0 0 6px}
+.st{float:inline-end;font-size:12px;color:var(--b)}
+.st.dev{color:#f5b84b}
+.feat{border-color:#2d4a8a;background:linear-gradient(160deg,#12204a,#0f1626)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.skills h3{font-size:16px;margin-bottom:10px;color:var(--b)}
+.pill{display:inline-block;background:#0b1222;border:1px solid var(--line);padding:4px 12px;border-radius:99px;font-size:13px;margin:0 5px 7px 0}
+[dir=rtl] .pill{margin:0 0 7px 5px}
+.tl .card{margin-bottom:14px}
+.tl small{color:var(--a)}
+ul{padding-inline-start:20px;color:var(--mu);font-size:15px;margin-top:8px}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mu);text-align:center;font-size:14px}
+.ar{display:none}
+[dir=rtl] .ar{display:revert}[dir=rtl] .en{display:none}
+@media(max-width:640px){nav .links a{display:none}}
+.pill,.chip,.tl .card,.tl small{direction:ltr;unicode-bidi:isolate}
+.tl .card{text-align:left}
+.pill,.chip{unicode-bidi:isolate}
 </style>
 </head>
 <body>
+<nav><div class="wrap"><b>M. Elhoshy</b><div class="links"><a href="#projects"><span class="en">Projects</span><span class="ar">المشاريع</span></a><a href="#skills"><span class="en">Skills</span><span class="ar">المهارات</span></a><a href="#exp"><span class="en">Experience</span><span class="ar">الخبرة</span></a><a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a><button class="lang" id="lg">العربية</button></div></div></nav>
 
-<header>
-  <div class="container">
-    <h1>Mohamed Hazem Elhoshy</h1>
-    <p class="tagline">Telecommunications &amp; Network Technician</p>
-    <p class="meta">B.Tech Information Technology student &middot; Damanhour, El Behera, Egypt</p>
-    <div class="links">
-      <a href="mailto:medohelhoshy@gmail.com">medohelhoshy@gmail.com</a>
-      <a href="https://github.com/medohelhoshy-lab">GitHub</a>
-    </div>
-  </div>
-</header>
+<header class="hero"><div class="wrap">
+<div class="tag"><span class="en">Open to freelance and remote work</span><span class="ar">متاح للعمل الحر والعمل عن بُعد</span></div>
+<h1><span class="en">Mohamed Hazem<br>Elhoshy</span><span class="ar">محمد حازم<br>الحوشي</span></h1>
+<p class="en">Telecom and network technician (CCNA, FTTH, CCTV) who also builds real software: study platforms, Android apps and Telegram bots used by hundreds of students.</p>
+<p class="ar">فني اتصالات وشبكات (CCNA، فايبر FTTH، كاميرات مراقبة) وكمان بيبني برامج حقيقية: منصات تعليمية وتطبيقات أندرويد وبوتات تيليجرام بيستخدمها مئات الطلاب.</p>
+<div class="cta"><a class="btn p" href="mailto:medohelhoshy@gmail.com"><span class="en">Get in touch</span><span class="ar">تواصل معي</span></a><a class="btn" href="https://github.com/medohelhoshy-lab">GitHub</a><a class="btn" href="https://elhoshy-tech.medohelhoshy.workers.dev">Elhoshy Tech</a></div>
+<div class="stats">
+<div><b>CCNAv7</b><small><span class="en">Full curriculum</span><span class="ar">المنهج كامل</span></small></div>
+<div><b>5</b><small><span class="en">Projects built</span><span class="ar">مشاريع مبنية</span></small></div>
+<div><b>300+</b><small><span class="en">Students on the platform's roster</span><span class="ar">طالب في قاعدة المنصة</span></small></div>
+<div><b>Telecom Egypt</b><small><span class="en">Training</span><span class="ar">تدريب</span></small></div>
+</div></div></header>
 
-<section id="about">
-  <div class="container">
-    <h2><span class="num">01.</span>About</h2>
-    <p class="about">
-      Telecommunications and network technician trained at WE School for Applied Technology
-      (in partnership with Telecom Egypt), currently completing a B.Tech in Information
-      Technology at New Assiut Technological University (expected graduation 2029).
-      Completed the full CCNAv7 curriculum and certified in Python Essentials and Pearson
-      BTEC Level 3 ICT Systems. Hands-on experience in optical fiber, FTTH and copper
-      networks, CCTV implementation, and network configuration through an intensive
-      internship at Telecom Egypt. Open to freelance work on Freelancer.com.
-    </p>
-  </div>
-</section>
+<section id="projects"><div class="wrap">
+<h2><i>01</i><span class="en">Projects</span><span class="ar">المشاريع</span></h2>
+<div class="grid">
+<a class="card feat" href="https://elhoshy-tech.medohelhoshy.workers.dev"><span class="st">● Live</span><h3>Elhoshy Tech</h3>
+<p class="en">Study platform and Android app for a whole university cohort: lectures, midterm review, student chat, CV builder, login alerts and a Telegram bot with class reminders and admin tools.</p>
+<p class="ar">منصة ومنصة أندرويد لدفعة جامعية كاملة: محاضرات، مذاكرة الميدترم، شات للطلبة، أداة عمل CV، تنبيهات دخول، وبوت تيليجرام بتذكير بالمحاضرات وأوامر إدارة.</p>
+<span class="chip">JavaScript</span><span class="chip">Cloudflare Workers</span><span class="chip">Firebase Auth</span><span class="chip">Telegram Bot API</span><span class="chip">Android</span></a>
+<div class="card"><span class="st">● Released</span><h3>صلاتي · Salati</h3>
+<p class="en">Android prayer app: prayer times and adhan, azkar, offline Quran, a religious quiz challenge. Built in Arabic first.</p>
+<p class="ar">تطبيق أندرويد للصلاة: مواقيت وأذان، أذكار، قرآن بدون إنترنت، وتحدي أسئلة دينية.</p>
+<span class="chip">Android</span><span class="chip">Arabic UI</span></div>
+<div class="card"><span class="st">● Graduation project</span><h3>Phishing Website Detector</h3>
+<p class="en">Checks links and messages for scams in plain Egyptian Arabic. Random Forest model, Chrome extension, link-checker website and admin dashboard.</p>
+<p class="ar">بيكشف الروابط والرسايل المحتالة بلغة بسيطة. موديل Random Forest، إضافة كروم، موقع لفحص الروابط ولوحة تحكم.</p>
+<span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span></div>
+<div class="card"><span class="st dev">● In development</span><h3>طريقك · Tare2ak</h3>
+<p class="en">Local navigation app in Egyptian dialect with spoken directions and speed-camera alerts.</p>
+<p class="ar">تطبيق خرائط بالبلدي بإرشاد صوتي وتنبيهات الرادار.</p><span class="chip">Android</span><span class="chip">Maps</span></div>
+<div class="card"><span class="st dev">● In development</span><h3>درسي · Darsy</h3>
+<p class="en">Management app for private teachers: groups, attendance, payments, arrears, exams and parent reports.</p>
+<p class="ar">تطبيق لإدارة المدرسين: مجموعات، حضور، مدفوعات، متأخرات، امتحانات وتقارير لأولياء الأمور.</p><span class="chip">Web</span><span class="chip">Cloudflare</span></div>
+<div class="card"><span class="st">2023</span><h3>CCTV Camera System</h3>
+<p class="en">Designed and installed a surveillance camera network for security and monitoring.</p>
+<p class="ar">تصميم وتركيب شبكة كاميرات مراقبة للأمان والمتابعة.</p><span class="chip">CCTV</span><span class="chip">Cabling</span></div>
+</div></div></section>
 
-<section id="skills">
-  <div class="container">
-    <h2><span class="num">02.</span>Skills</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Networking</h3>
-        <div class="tags">
-          <span class="tag">Switching &amp; routing</span>
-          <span class="tag">TCP/IP</span>
-          <span class="tag">Network design</span>
-          <span class="tag">Cisco Packet Tracer</span>
-          <span class="tag">VLANs</span>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Telecommunications</h3>
-        <div class="tags">
-          <span class="tag">Optical fiber</span>
-          <span class="tag">FTTH</span>
-          <span class="tag">Copper cabling</span>
-          <span class="tag">PDH / SDH / DWDM</span>
-          <span class="tag">Mobile systems (2G&ndash;4G)</span>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Light Current &amp; Electronics</h3>
-        <div class="tags">
-          <span class="tag">CCTV systems</span>
-          <span class="tag">Electronic circuits</span>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Programming &amp; Tools</h3>
-        <div class="tags">
-          <span class="tag">Python</span>
-          <span class="tag">C++</span>
-          <span class="tag">Linux</span>
-          <span class="tag">Web basics</span>
-          <span class="tag">Databases</span>
-          <span class="tag">AutoCAD</span>
-          <span class="tag">MS Office</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="skills"><div class="wrap">
+<h2><i>02</i><span class="en">Skills</span><span class="ar">المهارات</span></h2>
+<div class="skills">
+<div class="card"><h3>Networking</h3><span class="pill">Switching &amp; routing</span><span class="pill">TCP/IP</span><span class="pill">VLANs</span><span class="pill">Packet Tracer</span><span class="pill">Network design</span></div>
+<div class="card"><h3>Telecom</h3><span class="pill">Optical fiber</span><span class="pill">FTTH</span><span class="pill">Copper</span><span class="pill">PDH / SDH / DWDM</span><span class="pill">2G–4G</span></div>
+<div class="card"><h3>Software</h3><span class="pill">Python</span><span class="pill">C++</span><span class="pill">JavaScript</span><span class="pill">HTML/CSS</span><span class="pill">Linux</span><span class="pill">Databases</span></div>
+<div class="card"><h3>Tools</h3><span class="pill">AutoCAD</span><span class="pill">MS Office</span><span class="pill">Cloudflare</span><span class="pill">Firebase</span></div>
+</div></div></section>
 
-<section id="experience">
-  <div class="container">
-    <h2><span class="num">03.</span>Experience</h2>
-    <div class="card">
-      <h3>Telecommunications Technician Intern &mdash; Telecom Egypt</h3>
-      <p class="sub">Dec 2023 &ndash; Feb 2024 &middot; Training Center, Alexandria, Egypt</p>
-      <ul>
-        <li>Optical fiber and cabling: installation and maintenance procedures.</li>
-        <li>PDH, SDH and DWDM: applications in high-speed data transmission.</li>
-        <li>FTTH and copper networks: configuration and troubleshooting.</li>
-        <li>Mobile generations (2G&ndash;4G) and IMS in modern mobile networks.</li>
-        <li>Networking essentials: TCP/IP, routing and switching.</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Coding and Programming Intern &mdash; Samsung Innovation Campus (SIC)</h3>
-      <p class="sub">Apr 2022 &ndash; Aug 2022 &middot; Alexandria, Egypt</p>
-      <ul>
-        <li>Built interactive projects in Scratch, applications in Python, and low-level programs in C, strengthening problem solving across multiple languages.</li>
-      </ul>
-    </div>
-  </div>
-</section>
+<section id="exp"><div class="wrap">
+<h2><i>03</i><span class="en">Experience & education</span><span class="ar">الخبرة والتعليم</span></h2>
+<div class="tl">
+<div class="card"><small>Dec 2023 – Feb 2024</small><h3>Telecommunications Technician Intern · Telecom Egypt</h3><ul><li>Optical fiber and cabling installation and maintenance.</li><li>PDH, SDH, DWDM; FTTH and copper networks.</li><li>Networking essentials and mobile systems (2G–4G, IMS).</li></ul></div>
+<div class="card"><small>Apr – Aug 2022</small><h3>Coding and Programming Intern · Samsung Innovation Campus</h3><ul><li>Projects in Scratch, Python and C.</li></ul></div>
+<div class="card"><small>In progress</small><h3>B.Tech in Information Technology · New Assiut Technological University</h3><ul><li>Web programming, Linux, C++, databases, digital engineering.</li></ul></div>
+<div class="card"><small>2021 – 2024</small><h3>Applied Technology Diploma, Telecom &amp; Networking · WE School (with Telecom Egypt)</h3><ul><li>Pearson BTEC Level 3 Diploma in ICT Systems and Principles.</li></ul></div>
+<div class="card"><small>Certifications</small><h3>CCNAv7 · Python Essentials · BTEC L3 · Foundations of Cybersecurity</h3><ul><li>IoT Applications Development, Optical Transmission Techniques (NTI), Mobile Systems 2G/3G/4G.</li></ul></div>
+<div class="card"><small>Volunteering</small><h3>Peace Foundation · Life Makers · WE School</h3><ul><li>General Supervisor of Charitable Work, El Behera.</li></ul></div>
+</div></div></section>
 
-<section id="projects">
-  <div class="container">
-    <h2><span class="num">04.</span>Projects</h2>
-    <div class="card">
-      <h3>CCTV Camera System Implementation</h3>
-      <p class="sub">Jul 2023</p>
-      <ul>
-        <li>Designed and implemented a surveillance camera network to enhance security and monitoring capabilities.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="certifications">
-  <div class="container">
-    <h2><span class="num">05.</span>Certifications &amp; Courses</h2>
-    <div class="card">
-      <ul>
-        <li>CCNAv7 (Cisco, supported by Telecom Egypt)</li>
-        <li>Python Essentials (Cisco)</li>
-        <li>Pearson BTEC Level 3 Diploma in ICT Systems and Principles</li>
-        <li>Foundations of Cybersecurity (Coursera, IBM &amp; Cisco)</li>
-        <li>IoT Applications Development</li>
-        <li>Multiple Optical Transmission Techniques (National Telecommunication Institute)</li>
-        <li>Mobile Systems 2G / 3G / 4G</li>
-        <li>Operating Systems</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="education">
-  <div class="container">
-    <h2><span class="num">06.</span>Education</h2>
-    <div class="card">
-      <h3>Bachelor of Technology in Information Technology</h3>
-      <p class="sub">New Assiut Technological University &middot; 2024 &ndash; Present (expected graduation: 2029)</p>
-      <ul>
-        <li>Relevant coursework: Web Programming, Linux Essentials, C++, Database, Digital Engineering.</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Diploma of Applied Technology (Telecommunications &amp; Networking)</h3>
-      <p class="sub">WE School for Applied Technology (in partnership with Telecom Egypt) &middot; 2021 &ndash; 2024</p>
-      <ul>
-        <li>Qualification: Pearson BTEC Level 3 Diploma in ICT Systems and Principles.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="volunteering">
-  <div class="container">
-    <h2><span class="num">07.</span>Volunteering</h2>
-    <div class="card">
-      <ul>
-        <li>General Supervisor of Charitable Work &mdash; Peace Foundation (Ministry of Social Solidarity), El Behera, 2024 &ndash; Present</li>
-        <li>Student Volunteer, &ldquo;Ready for Tomorrow&rdquo; Program &mdash; Life Makers Foundation, Dec 2023</li>
-        <li>Volunteer Organizer, Admission Tests and Interviews &mdash; WE School for Applied Technology, Alexandria, 2022 &ndash; 2023</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="languages">
-  <div class="container">
-    <h2><span class="num">08.</span>Languages</h2>
-    <div class="card">
-      <ul>
-        <li>Arabic &mdash; Native</li>
-        <li>English &mdash; Intermediate</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <p>Contact: <a href="mailto:medohelhoshy@gmail.com">medohelhoshy@gmail.com</a></p>
-  </div>
-</footer>
-
-</body>
-  </html>
+<section id="contact"><div class="wrap"><div class="card feat" style="text-align:center;padding:44px 22px">
+<h2 style="margin-bottom:10px"><span class="en">Let's work together</span><span class="ar">نشتغل سوا</span></h2>
+<p class="en">Arabic (native) · English (intermediate) · Damanhour, Egypt</p><p class="ar">العربية (لغة أم) · الإنجليزية (متوسط) · دمنهور، مصر</p>
+<div class="cta" style="justify-content:center"><a class="btn p" href="mailto:medohelhoshy@gmail.com">medohelhoshy@gmail.com</a><a class="btn" href="https://github.com/medohelhoshy-lab">GitHub</a><a class="btn" href="https://www.facebook.com/mohamed.elhoshy.official">Facebook</a><a class="btn" href="https://www.youtube.com/@mohamed.elhoshy.official">YouTube</a></div>
+</div></div></section>
+<footer>© Mohamed Hazem Elhoshy</footer>
+<script>
+const h=document.documentElement,b=document.getElementById('lg');
+function set(l){h.lang=l;h.dir=l=='ar'?'rtl':'ltr';b.textContent=l=='ar'?'English':'العربية';localStorage.l=l}
+b.onclick=()=>set(h.dir=='rtl'?'en':'ar');
+set(localStorage.l||'en');
+</script>
+</body></html>
