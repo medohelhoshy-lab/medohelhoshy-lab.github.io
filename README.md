@@ -1,6 +1,6 @@
 # Mohamed Hazem Elhoshy — Portfolio
 
-Personal portfolio site for **Mohamed Hazem Elhoshy**, Telecommunications & Network Technician who also builds apps, bots and web platforms.
+Personal portfolio site for **Mohamed Hazem Elhoshy**, Telecommunications & Network Engineer who also builds apps, bots and web platforms.
 
 **Live site:** https://medohelhoshy-lab.github.io/
 
